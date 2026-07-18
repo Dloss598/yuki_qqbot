@@ -1,0 +1,7 @@
+.env
+data/
+people.json
+memory.md
+memory.md.bak
+__pycache__/
+*.py[cod]
